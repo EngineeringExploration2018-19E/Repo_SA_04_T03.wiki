@@ -24,6 +24,7 @@ The problem  is to design a robot for a robot manufacturing company which can ma
 |1. Energy|1. Indicate selected design|
 |2 .Data|2. Display design|
 ### Black box:
+![img_20180921_204015](https://user-images.githubusercontent.com/42507641/45896134-cfbef880-bdf0-11e8-95a4-6e7156c711b9.jpg)
 ## Task 2.5: Glass box representation of the above system:
 ## Task 2.6: The morphological chart:
 |Functions|Means 1|Means 2|Means 3|Means 4|
