@@ -26,6 +26,7 @@ The problem  is to design a robot for a robot manufacturing company which can ma
 ### Black box:
 ![img_20180921_204015](https://user-images.githubusercontent.com/42507641/45896134-cfbef880-bdf0-11e8-95a4-6e7156c711b9.jpg)
 ## Task 2.5: Glass box representation of the above system:
+![img_20180921_203924](https://user-images.githubusercontent.com/42507641/45896281-41974200-bdf1-11e8-9e87-e24fdbb8d5fa.jpg)
 ## Task 2.6: The morphological chart:
 |Functions|Means 1|Means 2|Means 3|Means 4|
 |---------|-------|-------|-------|-------|
