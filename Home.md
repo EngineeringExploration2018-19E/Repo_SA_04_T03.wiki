@@ -1,7 +1,8 @@
 # Conceptual Design 
 ##  Task 2.1 : Problem definition for the given need statement:
 The problem  is to design a robot for a robot manufacturing company which can make sand art for then to showcase in exhibition considering this we have to design a robot which is use friendly, which is easily portable, rigid in support and it should be able to perform tasks within the time limit effortlessly. The cost of the robot should be 80-100 cm in length and 20-30 cm in height. The dimensions of the sand plate is is supposed to be 60-70 cm square. The weight of the robot should not exceed 5 kg. the depth of the sand layer is supposed to be 2 inches. The execution time for the making of design should be less than 7 minuted. The robot should be able to take input of the design from the user and accordingly design it on sand plate. It should be able to indicate the completion of the design making process by a signal. The robot should be able to make at least 2 designs on the sand plate.
-##  Task 2.2: Use case to represent the above system.
+##  Task 2.2: Use case to represent the above system:
+![img_20180921_224536](https://user-images.githubusercontent.com/42507641/45896345-7d320c00-bdf1-11e8-983a-71b00df556d0.jpg)
 ##  Task 2.3: Functional Structure:
 |Use cases|Sub functions|
 |---------|-------------|
