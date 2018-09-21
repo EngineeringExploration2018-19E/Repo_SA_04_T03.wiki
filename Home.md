@@ -32,6 +32,7 @@ The problem  is to design a robot for a robot manufacturing company which can ma
 |Process of making design|Conveyor belt|Pulley|Causing the motion using magnet|Robotic arm|
 |Indication of design|Send message to the app|L.E.D indication|Machine turns off by itself|Beep indication|
 ## Task 2.7: conceptual models:
+![img_20180921_204035](https://user-images.githubusercontent.com/42507641/45896024-81a9f500-bdf0-11e8-935f-f5c27c1b4e74.jpg)
 ![img_20180921_204107](https://user-images.githubusercontent.com/42507641/45895628-4f4bc800-bdef-11e8-9747-530341e8238a.jpg)
 ![img_20180921_204120 1](https://user-images.githubusercontent.com/42507641/45895693-786c5880-bdef-11e8-9b24-d7779fcb7c6d.jpg)
 ![img_20180921_204140](https://user-images.githubusercontent.com/42507641/45895735-9a65db00-bdef-11e8-8754-1ccc78da62d2.jpg)
