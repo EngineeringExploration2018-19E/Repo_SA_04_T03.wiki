@@ -79,9 +79,7 @@ table 3
 |2|cost effective|
 |3|portable|
 |4|rigidity|
-|5|time efficient|
-|6|error-less design|
-|7|low maintenance|
+|5|low maintenance|
 
 ## 1.7  Distribution of the objectives according to their nature:
 table 4
