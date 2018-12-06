@@ -7,6 +7,8 @@ and with thw help of the bluetooth module
 
 we can input the design according to the needs by just changing the movement of the rack and pinion mechanism
 
+![screenshot 2](https://user-images.githubusercontent.com/42577877/49603954-a9056c80-f9b2-11e8-9cd6-18904c6a9301.png)
+
 #the code is as follows:
 
 
