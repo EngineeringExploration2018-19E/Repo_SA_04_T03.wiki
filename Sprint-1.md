@@ -1,6 +1,6 @@
 #  1) Sprint Planning:
 ## a) Flow Chart:
-
+![img_20181206_202235-min](https://user-images.githubusercontent.com/42507641/49591879-a8121200-f995-11e8-9035-36969952eefd.jpg)
 ## b) Circuit Diagram:
 ![img_20181027_132737](https://user-images.githubusercontent.com/42507641/49576026-2789ec00-f96a-11e8-8352-c00f3570e1d4.jpg)
 ## c)B.O.M (bill of materials):
