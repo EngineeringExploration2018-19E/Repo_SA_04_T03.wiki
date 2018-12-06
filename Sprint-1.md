@@ -1,5 +1,8 @@
 ### Sprint Planning:
 ## a) Flow Chart:
-
+![img_20181024_232001-min](https://user-images.githubusercontent.com/42507641/49577764-235fcd80-f96e-11e8-87ae-6972f90255ce.jpg)
 ## b) Circuit Diagram:
 ![img_20181027_132737](https://user-images.githubusercontent.com/42507641/49576026-2789ec00-f96a-11e8-8352-c00f3570e1d4.jpg)
+## c)B.O.M (bill of materials):
+### Sprint building : 
+Here is a picture of us building the machine. As seen in the picture it is in its initial stages of building which consisted of circular foam board with two pinions attached which can be controlled with the help of a dc motor.
