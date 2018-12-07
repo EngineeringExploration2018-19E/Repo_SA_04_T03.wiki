@@ -31,3 +31,4 @@ Here is a picture of us building the machine. As seen in the picture it is in it
 #  3) Sprint Testing:
 Here you will find a video showing the working of our project : 
  ![ezgif com-video-to-gif](https://user-images.githubusercontent.com/42507641/49578777-805c8300-f970-11e8-9b78-81db4625a02d.gif)
+![ezgif com-video-to-gif 1](https://user-images.githubusercontent.com/42493794/49624308-ed1a6080-f9f6-11e8-8291-f327cd3defe3.gif)
